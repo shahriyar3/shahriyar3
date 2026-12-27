@@ -19,7 +19,7 @@ Passionate about artificial intelligence, agentic AI, and the future of autonomo
 - 🔭 Working on backend systems, infrastructure, and AI-powered applications
 - 🌱 Exploring LLMs, AI agents, and intelligent automation
 - 💬 Open to collaboration on software engineering, SRE, and AI projects
-- 📍 Tehran, Iran · [@Homsa](https://github.com/Homsa)
+- 📍 Tehran, Iran · [@SibApp](https://github.com/Homsa)
 
 ---
 
